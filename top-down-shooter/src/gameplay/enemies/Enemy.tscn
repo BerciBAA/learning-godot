@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c2gwjnbnewthp"]
+
+[ext_resource type="Script" uid="uid://biuthu5kqlnap" path="res://src/gameplay/enemies/enemy.gd" id="1_bj521"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(64, 64)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 200.0
+
+[node name="Enemy" type="CharacterBody2D" unique_id=638008458]
+script = ExtResource("1_bj521")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1570998642]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1552627541]
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+color = Color(0.75013524, 0, 0.08883806, 1)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=855914464]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1654027533]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

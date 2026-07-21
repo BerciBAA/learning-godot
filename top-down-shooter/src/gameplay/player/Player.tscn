@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bigvgw00r5sfg"]
+
+[ext_resource type="Script" uid="uid://c5uyqp0wig0ts" path="res://src/gameplay/player/player.gd" id="1_khxic"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(64, 64)
+
+[node name="Player" type="CharacterBody2D" unique_id=1339950556]
+script = ExtResource("1_khxic")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=498777861]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=974968957]
+unique_name_in_owner = true
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+
+[node name="FirerateTimer" type="Timer" parent="." unique_id=2077246994]
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1446264194]
+position = Vector2(32, 0)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=465964044]

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cyifnrrfhe5vs"]
+
+[ext_resource type="Script" uid="uid://df4iuq3xjqpgc" path="res://src/gameplay/player/bullet/bullet.gd" id="1_eody0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(2, 4)
+
+[node name="Bullet" type="Area2D" unique_id=198947367]
+script = ExtResource("1_eody0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1947947326]
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=783205739]
+
+[node name="ColorRect" type="ColorRect" parent="VisibleOnScreenEnabler2D" unique_id=1697063984]
+offset_left = 2.0
+offset_top = -1.0
+offset_right = 4.0
+offset_bottom = 3.0
+rotation = 1.5707964
+color = Color(0.19434929, 0.19434926, 0.19434926, 1)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenEnabler2D" to="." method="_on_visible_on_screen_enabler_2d_screen_exited"]

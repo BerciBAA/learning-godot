@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dnw6qcfj8vs0q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(32, 32)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h8qul"]
+load_path = "res://.godot/imported/wall.png-fd12e1e7b5280e42764b9fdb22a0ff89.ctex"
+
+[node name="Wall" type="StaticBody2D" unique_id=699411814]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=552236928]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1489685394]
+texture = SubResource("CompressedTexture2D_h8qul")

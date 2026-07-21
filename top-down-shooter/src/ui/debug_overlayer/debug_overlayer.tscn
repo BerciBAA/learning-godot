@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://pcrb3fa0u6pp"]
+
+[ext_resource type="Script" uid="uid://d120pimlm8bo7" path="res://src/ui/debug_overlayer/debug_overlayer.gd" id="1_7sup3"]
+
+[node name="DebugLayer" type="Control" unique_id=2069799477]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7sup3")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2025022363]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=2045186958]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="FpsLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=664953724]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.29803923, 1, 0.21960784, 1)
+theme_override_font_sizes/font_size = 12
+
+[node name="VersionInfo" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1568253757]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+
+[node name="DebugInfo" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1817841779]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12

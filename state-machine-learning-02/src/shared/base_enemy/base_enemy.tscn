@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dooxtm0u60ua4"]
+
+[ext_resource type="PackedScene" uid="uid://bk8ggwlj1bhgb" path="res://src/shared/base_character/base_character.tscn" id="1_jn56e"]
+[ext_resource type="Script" uid="uid://dxqg6ufml43d0" path="res://src/shared/base_enemy/base_enemy.gd" id="2_14hst"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(124, 20)
+
+[node name="BaseCharacter" unique_id=236323223 instance=ExtResource("1_jn56e")]
+script = ExtResource("2_14hst")
+stop_distance = 50.0
+
+[node name="Detector" type="Area2D" parent="." index="4" unique_id=1512845015]
+
+[node name="DetectorCollision" type="CollisionShape2D" parent="Detector" index="0" unique_id=127243671]
+shape = SubResource("RectangleShape2D_g4v7s")

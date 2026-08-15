@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://dins37jrjbsft"]
+
+[ext_resource type="PackedScene" uid="uid://c8iprgomn06u7" path="res://src/gameplay/player/player.tscn" id="2_2bq4j"]
+[ext_resource type="PackedScene" uid="uid://bq4e4kmwqrghh" path="res://src/gameplay/enemies/knight/knight.tscn" id="2_u5c0w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(288.00006, 20)
+
+[node name="Level01" type="Node2D" unique_id=1028042906]
+
+[node name="Knight" parent="." unique_id=896696100 instance=ExtResource("2_u5c0w")]
+position = Vector2(600, 565)
+collision_layer = 2
+collision_mask = 4
+
+[node name="Player" parent="." unique_id=236323223 instance=ExtResource("2_2bq4j")]
+position = Vector2(467, 563)
+collision_mask = 4
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1766886551]
+position = Vector2(11, -2)
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=445238432]
+position = Vector2(670, 600.99994)
+scale = Vector2(0.99999994, 0.9999999)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=1476065850]
+offset_left = 526.0
+offset_top = 591.0
+offset_right = 643.0
+offset_bottom = 611.0
+scale = Vector2(2.456698, 1.0096242)
+metadata/_edit_use_anchors_ = true
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=720093579]
+position = Vector2(104, -89)
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=917525814]
+position = Vector2(584.5, 601)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D3" unique_id=1425492074]
+offset_left = 440.0
+offset_top = 591.0
+offset_right = 557.0
+offset_bottom = 611.0
+scale = Vector2(2.4685614, 0.9599249)
+metadata/_edit_use_anchors_ = true
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1929745050]
+position = Vector2(-191, -2)
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=563958102]
+position = Vector2(584.5, 601)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D2" unique_id=1796611261]
+offset_left = 439.0
+offset_top = 591.0
+offset_right = 556.0
+offset_bottom = 611.0
+scale = Vector2(2.4788277, 1.0624996)
+metadata/_edit_use_anchors_ = true

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bigvgw00r5sfg"]
 
 [ext_resource type="Script" uid="uid://c5uyqp0wig0ts" path="res://src/gameplay/player/player.gd" id="1_khxic"]
+[ext_resource type="Texture2D" uid="uid://bivd3mgemt177" path="res://icon.svg" id="2_2bvh7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(64, 64)
@@ -24,3 +25,9 @@ offset_bottom = 32.0
 position = Vector2(32, 0)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=465964044]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=245360075]
+position = Vector2(0.062500715, 0.06250167)
+rotation = -1.5696186
+scale = Vector2(0.49902344, 0.4990234)
+texture = ExtResource("2_2bvh7")

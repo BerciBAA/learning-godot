@@ -1,6 +1,16 @@
 [gd_scene format=3 uid="uid://dgw3ulemagg53"]
 
 [ext_resource type="Script" uid="uid://kindbo1u45tt" path="res://src/levels/prototypes/test_level_1/test_level_01.gd" id="1_qn0eu"]
+[ext_resource type="PackedScene" uid="uid://c2gwjnbnewthp" path="res://src/gameplay/enemies/Enemy.tscn" id="2_ntsrd"]
 
 [node name="TestLevel1" type="Node2D" unique_id=140227050]
 script = ExtResource("1_qn0eu")
+
+[node name="Enemy" parent="." unique_id=638008458 instance=ExtResource("2_ntsrd")]
+position = Vector2(242, 162)
+
+[node name="Enemy" parent="Enemy" unique_id=861974059 instance=ExtResource("2_ntsrd")]
+position = Vector2(205, -210)
+
+[node name="Enemy" parent="Enemy/Enemy" unique_id=851519377 instance=ExtResource("2_ntsrd")]
+position = Vector2(242, 162)

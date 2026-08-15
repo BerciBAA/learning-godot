@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cens64mfmj4oh"]
+
+[ext_resource type="Script" uid="uid://ycn6h8dgsrb8" path="res://src/reusable/detector/detector.gd" id="1_du1ch"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(100, 20)
+
+[node name="Detector" type="Area2D" unique_id=1980046423]
+script = ExtResource("1_du1ch")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=449687736]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="LeftRayCast2D" type="RayCast2D" parent="." unique_id=1352840061]
+target_position = Vector2(-65, 0)
+
+[node name="RightRayCast2D" type="RayCast2D" parent="." unique_id=1166821014]
+target_position = Vector2(65, 0)

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://rqps2jv15p1f"]
+
+[ext_resource type="PackedScene" uid="uid://bk8ggwlj1bhgb" path="res://src/shared/base_character/base_character.tscn" id="1_ty0vq"]
+[ext_resource type="Script" uid="uid://c3jp1x3u74u2g" path="res://src/shared/base_player/base_player.gd" id="2_ty0vq"]
+
+[node name="BaseCharacter" unique_id=236323223 instance=ExtResource("1_ty0vq")]
+script = ExtResource("2_ty0vq")
+roll_speed = 180.0
